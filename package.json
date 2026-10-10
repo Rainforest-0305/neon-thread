@@ -1,0 +1,23 @@
+{
+  "name": "neon-thread",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "granite dev",
+    "build": "npm run clean && ait build",
+    "deploy": "ait deploy",
+    "web:dev": "vite",
+    "web:build": "npm run clean && vite build",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@apps-in-toss/bridge-core": "2.10.8",
+    "@apps-in-toss/web-framework": "2.10.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.0.0"
+  }
+}
